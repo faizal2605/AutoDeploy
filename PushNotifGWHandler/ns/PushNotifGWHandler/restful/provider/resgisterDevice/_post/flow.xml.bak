@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<FLOW VERSION="3.0" CLEANUP="true">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<INVOKE TIMEOUT="" SERVICE="PushNotifGWHandler.services:registerDevice" VALIDATE-IN="$none" VALIDATE-OUT="$none">
+  <COMMENT></COMMENT>
+
+  <!-- nodes -->
+
+<MAP MODE="OUTPUT">
+
+  <!-- nodes -->
+
+<MAPDELETE FIELD="/reqHeader;4;0;PushNotifGWCommon.doc.common:Header">
+</MAPDELETE>
+
+<MAPDELETE FIELD="/reqBody;4;0;PushNotifGWCommon.doc.registerDeviceDocs:RegisterDeviceReqBody">
+</MAPDELETE>
+</MAP>
+</INVOKE>
+</FLOW>

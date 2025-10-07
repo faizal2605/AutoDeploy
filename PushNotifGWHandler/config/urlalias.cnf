@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="PushNotif/push">rest/PushNotifGWHandler/restful/provider/pushNotification</value>
+  <value name="PushNotif/unregisterDevice">rest/PushNotifGWHandler/restful/provider/unregisterDevice</value>
+  <value name="PushNotif/updateDevice">rest/PushNotifGWHandler/restful/provider/updateDevice</value>
+  <value name="PushNotif/registerDevice">rest/PushNotifGWHandler/restful/provider/resgisterDevice</value>
+  <value name="PushNotifGWWS">ws/PushNotifGWHandler.ws.provider:PushNotifGWProvider</value>
+  <value name="PushNotifPort">ws/PushNotifGWHandler.ws.provider.PushNotifGWProvider/PushNotifGWHandler_ws_provider_PushNotifGWProvider_Port</value>
+  <record name="dngw" javaclass="com.wm.util.Values">
+    <value name="urlPath">rad/PushNotifGWHandler.restful.provider:pushNotification_rad</value>
+    <record name="portMap" javaclass="com.wm.util.Values">
+    </record>
+  </record>
+</Values>

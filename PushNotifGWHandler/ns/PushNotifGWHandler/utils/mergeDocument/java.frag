@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="name">mergeDocument</value>
+  <value name="encodeutf8">true</value>
+  <value name="body">DQoNCi8vIHBpcGVsaW5lDQpJRGF0YUN1cnNvciBwaXBlbGluZUN1cnNvciA9IHBpcGVsaW5lLmdl
+dEN1cnNvcigpOw0KDQoJLy8gb3JpZ2luYWxEb2N1bWVudA0KCUlEYXRhCW9yaWdpbmFsRG9jdW1l
+bnQgPSBJRGF0YVV0aWwuZ2V0SURhdGEoIHBpcGVsaW5lQ3Vyc29yLCAib3JpZ2luYWxEb2N1bWVu
+dCIgKTsNCglpZiAoIG9yaWdpbmFsRG9jdW1lbnQgIT0gbnVsbCkNCgl7DQoJfQ0KDQoJLy8gdXBk
+YXRlZERvY3VtZW50DQoJSURhdGEJdXBkYXRlZERvY3VtZW50ID0gSURhdGFVdGlsLmdldElEYXRh
+KCBwaXBlbGluZUN1cnNvciwgInVwZGF0ZWREb2N1bWVudCIgKTsNCglpZiAoIHVwZGF0ZWREb2N1
+bWVudCAhPSBudWxsKQ0KCXsNCgl9DQoJDQoJSURhdGFVdGlsLm1lcmdlKHVwZGF0ZWREb2N1bWVu
+dCwgb3JpZ2luYWxEb2N1bWVudCk7DQpwaXBlbGluZUN1cnNvci5kZXN0cm95KCk7DQoNCi8vIHBp
+cGVsaW5lDQoNCgk=</value>
+</Values>
